@@ -186,7 +186,7 @@ Special thanks to the mentors and instructors for providing guidance and an oppo
 
 ## Author
 
-PP Krishna
+P P Krishna
 
 GitHub: https://github.com/krishnapp2004
 
